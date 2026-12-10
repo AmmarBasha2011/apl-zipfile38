@@ -3,7 +3,7 @@
  "package": "zipfile38",
  "version": "1.0.0",
  "title": "مكتبة zipfile38 للغة APL",
- "description": "مكتبة zipfile38 للغة APL. كلمات عربية للغة APL تلف حزمة zipfile38.",
+ "description": "قراءة وكتابة أرشيفات ZIP بإصدار أحدث بأسماء عربية: الضغط والاستخراج.",
  "entry": "zipfile38_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
